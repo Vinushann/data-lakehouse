@@ -1,0 +1,135 @@
+# ====================================
+# Data Lakehouse .gitignore
+# ====================================
+
+# ====================================
+# Environment & Secrets
+# ====================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+
+# ====================================
+# MinIO Data (Local Storage)
+# ====================================
+minio-data/
+
+# ====================================
+# Spark
+# ====================================
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+
+# ====================================
+# Python
+# ====================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+ENV/
+env/
+.venv/
+
+# ====================================
+# IDE & Editor
+# ====================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# ====================================
+# Testing & Coverage
+# ====================================
+.coverage
+.pytest_cache/
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# ====================================
+# Jupyter Notebooks
+# ====================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ====================================
+# Docker
+# ====================================
+# Don't ignore docker-compose.yml, but ignore overrides
+docker-compose.override.yml
+docker-compose.*.yml
+!docker-compose.yml
+
+# ====================================
+# OS Generated Files
+# ====================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ====================================
+# Temporary Files
+# ====================================
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# ====================================
+# JAR Files (except required ones)
+# ====================================
+*.jar
+!jars/*.jar
+
+# ====================================
+# Data Files (for testing)
+# ====================================
+*.csv
+*.parquet
+*.avro
+*.orc
+!tests/fixtures/*.csv
+!tests/fixtures/*.json
